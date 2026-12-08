@@ -3,8 +3,8 @@
 A royal luxury Muslim wedding invitation website for **Arshad & Fiza K**.
 
 - **Groom**: Arshad
-- **Bride**: Fiza K (D/o Nashhal K & Rajeena K.K)
-- **Residence**: Hassan’s Tharivilapadam, Naduvattam, Beypore, Kozhikode, Kerala 673015
+- **Groom**: Arshad (S/o Abdul Razak & Thasleena — Pannikkarthodi, Kuttikkattoor, Kozhikode)
+- **Bride**: Fiza K (D/o Nashhal K & Rajeena K.K — Hassan’s Tharivilapadam, Naduvattam, Beypore, Kozhikode, Kerala 673015)
 - **Wedding Date**: Sunday, December 20, 2026 (20/12/2026)
 - **Wedding Time**: 5:00 PM – 9:00 PM (Nikah)
 - **Venue**: M R Greens Convention

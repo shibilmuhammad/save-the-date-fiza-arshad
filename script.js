@@ -549,7 +549,7 @@ document.addEventListener('DOMContentLoaded', () => {
         shareBtn.addEventListener('click', async () => {
             const shareData = {
                 title: 'Save the Date | Arshad & Fiza K',
-                text: 'With the blessings of Almighty Allah & our families, Nashhal K & Rajeena K.K (Hassan’s Tharivilapadam, Naduvattam, Beypore, Kozhikode, Kerala 673015) cordially invite you to celebrate the Nikah ceremony of Arshad & Fiza K on Sunday, December 20, 2026 from 5:00 PM to 9:00 PM at M R Greens Convention. Kindly grace this occasion with your presence and duas.',
+                text: 'With the blessings of Almighty Allah & our families, Abdul Razak & Thasleena (Pannikkarthodi, Kuttikkattoor, Kozhikode) cordially invite you to celebrate the Nikah ceremony of Arshad & Fiza K on Sunday, December 20, 2026 from 5:00 PM to 9:00 PM at M R Greens Convention. Kindly grace this occasion with your presence and duas.',
                 url: window.location.href
             };
 
